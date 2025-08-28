@@ -1,0 +1,159 @@
+[
+  {
+    "type": "run:start",
+    "startedAt": "2025-08-28T04:53:37.182Z"
+  },
+  {
+    "type": "test",
+    "spec": "cypress\\e2e\\wbs\\wbs_e2e_public.cy.ts",
+    "title": [
+      "WBS JR - Public E2E (Production-safe)",
+      "Halaman Mekanisme Pelaporan dapat diakses & menampilkan judul"
+    ],
+    "state": "passed",
+    "duration": 625,
+    "startedAt": null,
+    "finishedAt": null,
+    "err": null
+  },
+  {
+    "type": "test",
+    "spec": "cypress\\e2e\\wbs\\wbs_e2e_public.cy.ts",
+    "title": [
+      "WBS JR - Public E2E (Production-safe)",
+      "Halaman Ruang Lingkup dapat diakses & menampilkan judul"
+    ],
+    "state": "passed",
+    "duration": 714,
+    "startedAt": null,
+    "finishedAt": null,
+    "err": null
+  },
+  {
+    "type": "test",
+    "spec": "cypress\\e2e\\wbs\\wbs_e2e_public.cy.ts",
+    "title": [
+      "WBS JR - Public E2E (Production-safe)",
+      "Halaman Perlindungan Pelapor dapat diakses & menampilkan judul"
+    ],
+    "state": "passed",
+    "duration": 564,
+    "startedAt": null,
+    "finishedAt": null,
+    "err": null
+  },
+  {
+    "type": "test",
+    "spec": "cypress\\e2e\\wbs\\wbs_e2e_public.cy.ts",
+    "title": [
+      "WBS JR - Public E2E (Production-safe)",
+      "Route yang harus login → redirect ke /login ATAU tampil halaman Laporan Saya"
+    ],
+    "state": "failed",
+    "duration": 4269,
+    "startedAt": null,
+    "finishedAt": null,
+    "err": {
+      "message": "Timed out retrying after 4000ms: expected 'Page Not Found' to match /laporan/i",
+      "stack": "AssertionError: Timed out retrying after 4000ms: expected 'Page Not Found' to match /laporan/i\n    at Context.eval (webpack://cypress-multi-web-local/./cypress/e2e/wbs/wbs_e2e_public.cy.ts:40:0)"
+    }
+  },
+  {
+    "type": "test",
+    "spec": "cypress\\e2e\\wbs\\wbs_e2e_public.cy.ts",
+    "title": [
+      "WBS JR - Public E2E (Production-safe)",
+      "Reset password: halaman terbuka & form bisa dikirim (tanpa verifikasi hasil)"
+    ],
+    "state": "passed",
+    "duration": 2923,
+    "startedAt": null,
+    "finishedAt": null,
+    "err": null
+  },
+  {
+    "type": "test",
+    "spec": "cypress\\e2e\\wbs\\wbs_e2e_public.cy.ts",
+    "title": [
+      "WBS JR - Public E2E (Production-safe)",
+      "Tambah Laporan (Step 1) - isi minimal lalu klik next → terblokir reCAPTCHA (validasi muncul)"
+    ],
+    "state": "failed",
+    "duration": 990,
+    "startedAt": null,
+    "finishedAt": null,
+    "err": {
+      "message": "Syntax error, unrecognized expression: input[name=\"tanggal\"], input[placeholder*=\"tanggal\" i], input[placeholder*=\"dd/mm/yyyy\" i]",
+      "stack": "Error: Syntax error, unrecognized expression: input[name=\"tanggal\"], input[placeholder*=\"tanggal\" i], input[placeholder*=\"dd/mm/yyyy\" i]\n    at ga.error (https://wbs.jasaraharja.co.id/assets/jquery/jquery-3.2.1.min.js:2:13370)\n    at ga.tokenize (https://wbs.jasaraharja.co.id/assets/jquery/jquery-3.2.1.min.js:2:19359)\n    at r.ga [as find] (https://wbs.jasaraharja.co.id/assets/jquery/jquery-3.2.1.min.js:2:7002)\n    at r.fn.init.find (https://wbs.jasaraharja.co.id/assets/jquery/jquery-3.2.1.min.js:2:24940)\nFrom previous event:\n    at Promise.longStackTracesCaptureStackTrace [as _captureStackTrace] (https://wbs.jasaraharja.co.id/__cypress/runner/cypress_runner.js:3509:19)\n    at Promise._then (https://wbs.jasaraharja.co.id/__cypress/runner/cypress_runner.js:1262:17)\n    at Promise._passThrough (https://wbs.jasaraharja.co.id/__cypress/runner/cypress_runner.js:4133:17)\n    at Promise.lastly.Promise.finally (https://wbs.jasaraharja.co.id/__cypress/runner/cypress_runner.js:4142:17)\n    at Object.onRunnableRun (https://wbs.jasaraharja.co.id/__cypress/runner/cypress_runner.js:162872:53)\n    at $Cypress.action (https://wbs.jasaraharja.co.id/__cypress/runner/cypress_runner.js:41484:28)\n    at Runnable.run (https://wbs.jasaraharja.co.id/__cypress/runner/cypress_runner.js:145460:13)\n    at Runner.runTest (https://wbs.jasaraharja.co.id/__cypress/runner/cypress_runner.js:155402:10)\n    at <unknown> (https://wbs.jasaraharja.co.id/__cypress/runner/cypress_runner.js:155528:12)\n    at next (https://wbs.jasaraharja.co.id/__cypress/runner/cypress_runner.js:155311:14)\n    at <unknown> (https://wbs.jasaraharja.co.id/__cypress/runner/cypress_runner.js:155321:7)\n    at next (https://wbs.jasaraharja.co.id/__cypress/runner/cypress_runner.js:155223:14)\n    at <unknown> (https://wbs.jasaraharja.co.id/__cypress/runner/cypress_runner.js:155289:5)\n    at timeslice (https://wbs.jasaraharja.co.id/__cypress/runner/cypress_runner.js:145800:27)"
+    }
+  },
+  {
+    "type": "test",
+    "spec": "cypress\\e2e\\wbs\\wbs_e2e_public.cy.ts",
+    "title": [
+      "WBS JR - Public E2E (Production-safe)",
+      "Cek Status Anonim - form tampil & ID palsu menghasilkan feedback"
+    ],
+    "state": "passed",
+    "duration": 1518,
+    "startedAt": null,
+    "finishedAt": null,
+    "err": null
+  },
+  {
+    "type": "test",
+    "spec": "cypress\\e2e\\wbs\\wbs_e2e_public.cy.ts",
+    "title": [
+      "WBS JR - Public E2E (Production-safe)",
+      "Responsif - navbar dapat diakses di mobile"
+    ],
+    "state": "passed",
+    "duration": 355,
+    "startedAt": null,
+    "finishedAt": null,
+    "err": null
+  },
+  {
+    "type": "test",
+    "spec": "cypress\\e2e\\wbs\\wbs_e2e_public.cy.ts",
+    "title": [
+      "WBS JR - Public E2E (Production-safe)",
+      "Dropdown \"TENTANG WBS\" berisi item lengkap"
+    ],
+    "state": "passed",
+    "duration": 757,
+    "startedAt": null,
+    "finishedAt": null,
+    "err": null
+  },
+  {
+    "type": "test",
+    "spec": "cypress\\e2e\\wbs\\wbs_e2e_public.cy.ts",
+    "title": [
+      "WBS JR - Public E2E (Production-safe)",
+      "Anchor \"Apa itu WBS?\" bekerja"
+    ],
+    "state": "passed",
+    "duration": 629,
+    "startedAt": null,
+    "finishedAt": null,
+    "err": null
+  },
+  {
+    "type": "test",
+    "spec": "cypress\\e2e\\wbs\\wbs_e2e_public.cy.ts",
+    "title": [
+      "WBS JR - Public E2E (Production-safe)",
+      "Manual – User Pelapor tersedia (PDF dapat diunduh)"
+    ],
+    "state": "passed",
+    "duration": 982,
+    "startedAt": null,
+    "finishedAt": null,
+    "err": null
+  },
+  {
+    "type": "run:end",
+    "endedAt": "2025-08-28T04:53:52.003Z"
+  }
+]
