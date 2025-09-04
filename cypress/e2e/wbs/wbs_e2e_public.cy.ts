@@ -70,49 +70,34 @@ describe('WBS JR - Public E2E (Production-safe)', () => {
   const yyyy = String(today.getFullYear());
   const dateStr = `${dd}/${mm}/${yyyy}`;
 
-  // Tanggal (jika ada)
-  cy.get('body').then(($b) => {
-    const selDate = 'input[name="tanggal"], input[placeholder*="tanggal" i], input[placeholder*="dd/mm/yyyy" i]';
-    if ($b.find(selDate).length) {
-      cy.get(selDate).first().clear().type(dateStr, { force: true });
-    }
-  });
+  // Isi tanggal
+  cy.get('input[name="tanggal"], input[placeholder*="tanggal"], input[placeholder*="dd/mm/yyyy"]')
+    .first().clear().type(dateStr, { force: true });
 
-  // Tempat/Lokasi (jika ada)
-  cy.get('body').then(($b) => {
-    const selLoc = 'input[name="tempat"], input[placeholder*="tempat" i], input[placeholder*="lokasi" i]';
-    if ($b.find(selLoc).length) {
-      cy.get(selLoc).first().type('Bekasi', { force: true });
-    }
-  });
+  // Isi tempat
+  cy.get('input[name="tempat"], input[placeholder*="tempat"], input[placeholder*="lokasi"]')
+    .first().type('Bekasi', { force: true });
 
-  // Judul (jika ada)
-  cy.get('body').then(($b) => {
-    const selTitle = 'input[name="judul"], input[placeholder*="judul" i]';
-    if ($b.find(selTitle).length) {
-      cy.get(selTitle).first().type('Uji E2E - Cypress', { force: true });
-    }
-  });
+  // Isi judul
+  cy.get('input[name="judul"], input[placeholder*="judul"]')
+    .first().type('Uji E2E - Cypress', { force: true });
 
-  // Deskripsi: coba textarea, kalau tidak ada → coba editor WYSIWYG (contenteditable/Quill)
-  cy.get('body').then(($b) => {
-    const selTA = 'textarea[name="deskripsi"], textarea[placeholder*="uraian" i], textarea[placeholder*="deskripsi" i]';
-    const selCE = '[contenteditable="true"], .ql-editor';
-    if ($b.find(selTA).length) {
-      cy.get(selTA).first().type('Deskripsi uji otomatis (production-safe).', { force: true });
-    } else if ($b.find(selCE).length) {
-      cy.get(selCE).first().click().type('Deskripsi uji otomatis (production-safe).');
-    } else {
-      cy.log('Tidak ada field deskripsi yang terdeteksi — lanjutkan saja');
-    }
-  });
+  // Isi uraian/deskripsi
+  // Isi uraian lengkap
+cy.contains('label', /uraian lengkap/i)
+  .parent()
+  .find('textarea')
+  .type('Deskripsi uji otomatis (production-safe).', { force: true });
 
-  cy.contains('button, [role="button"]', /(ke step 2\/2|lanjut|selanjutnya|berikut|next)/i, { timeout: 10000 })
+
+  // Klik Next
+  cy.contains('button, [role="button"]', /(ke step 2\/2|lanjut|selanjutnya|berikut|next)/i)
     .click();
 
+  // Validasi: captcha / alert muncul
   cy.location('pathname').should('include', '/laporan/tambah');
-  cy.contains(/wajib|harus diisi|required|captcha|recaptcha|verifikasi/i).should('be.visible');
   cy.get('iframe[src*="recaptcha"]').should('exist');
+  cy.contains(/wajib|harus diisi|required|captcha|recaptcha|verifikasi/i).should('exist');
 });
 
 
